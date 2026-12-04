@@ -49,7 +49,12 @@
       "name": "SehatLink-telemedicine",
       "line": "Telemedicine web app.",
       "url": "https://github.com/harish05-q/SehatLink-telemedicine"
+    },
+    {
+      "name": "PInTrace",
+      "line": "TypeScript project.",
+      "url": "https://github.com/harish05-q/PInTrace"
     }
   ],
-  "refreshedAt": "2026-12-04T07:37:00.866Z"
+  "refreshedAt": "2026-12-04T20:28:50.838Z"
 }
