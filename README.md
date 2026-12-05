@@ -46,7 +46,7 @@
 <br><sub><a href="https://github.com/harish05-q/QGen-AI">repo</a> · <a href="https://qgen-ai.onrender.com/">live demo</a></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="#lab-notebook"><img src="assets/static/card-lab.svg?v=f7fb118" width="100%" alt="Lab notebook: Experiments and smaller builds: LSTM, classifiers, coursework."></a>
+<a href="#lab-notebook"><img src="assets/static/card-lab.svg?v=bdf61c9" width="100%" alt="Lab notebook: Experiments and smaller builds: LSTM, classifiers, coursework."></a>
 <br><sub><a href="#lab-notebook">expand the lab notebook</a></sub>
 </td>
 </tr>
@@ -73,11 +73,11 @@
 
 <a name="pulse"></a>
 <p align="center"><img src="assets/generated/pulse.svg?v=3d81b07" width="100%" alt="Commit pulse: weekly contributions over the last year drawn as a heartbeat line"></p>
-<p align="center"><img src="assets/generated/latest.svg?v=565e423" width="100%" alt="Latest pushes: the four most recently pushed repositories and their last commit"></p>
+<p align="center"><img src="assets/generated/latest.svg?v=68d858b" width="100%" alt="Latest pushes: the four most recently pushed repositories and their last commit"></p>
 
 <a name="stack"></a>
 <p align="center"><img src="assets/generated/stack.svg?v=8844555" width="100%" alt="Tech stack grouped by languages, backend and data, frontend, AI and LLM, infra and tooling, core CS"></p>
 <p align="center"><img src="assets/generated/cp.svg?v=67d32fb" width="100%" alt="Competitive programming scoreboard"></p>
 
 <p align="center"><img src="assets/static/footer.svg?v=e9a1d08" width="100%" alt="learn · repeat: diagnose, recommend, policy check, execute, observe, recover"></p>
-<p align="center"><sub>last refreshed 2026-12-04 20:28 UTC by a GitHub Action</sub></p>
+<p align="center"><sub>last refreshed 2026-12-05 06:41 UTC by a GitHub Action</sub></p>
